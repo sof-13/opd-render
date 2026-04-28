@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зачем нужны инженеры</title>
+    <link rel="stylesheet" href="/css/style.css?v=15">
+    <style>
+        .gear-info {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .gear-info span {
+            margin-top: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #06325f;
+            letter-spacing: 1px;
+            background: rgba(255,255,255,0.8);
+            padding: 4px 10px;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        .gear-info:hover span {
+            color: #7f9ab7;
+            background: rgba(255,255,255,0.95);
+            transform: scale(1.05);
+        }
+        @media (max-width: 900px) {
+            .gear-info { top: 15px; right: 15px; }
+            .gear-info span { font-size: 11px; padding: 3px 8px; }
+        }
+    </style>
+</head>
+<body>
+<a href="/about" class="gear-info">
+    <div class="gear">
+        <div class="gear-tooth"></div>
+        <div class="gear-tooth"></div>
+        <div class="gear-tooth"></div>
+        <div class="gear-tooth"></div>
+        <div class="gear-tooth"></div>
+        <div class="gear-tooth"></div>
+        <div class="gear-tooth"></div>
+        <div class="gear-tooth"></div>
+        <div class="gear-body"></div>
+        <div class="gear-center"></div>
+    </div>
+    <span>ИНФО</span>
+</a>
+
+<div class="header-section">
+    <!-- Логотип слева -->
+    <div class="logo-left">
+        <img src="/images/main/logo.png" alt="Логотип">
+    </div>
+
+    <h1>Зачем нужны инженеры</h1>
+
+    <!-- Новая подводка -->
+    <div class="intro-text">
+        <p>Инженер — это человек, который превращает идеи в реальность. Тот, кто не боится сложных задач, ищет нестандартные решения и создаёт технологии, которые меняют жизнь к лучшему. Это профессия для тех, кто хочет не просто наблюдать за прогрессом, а быть его автором.</p>
+        <p class="intro-question">Давайте разберёмся, что на самом деле скрывается за этой профессией, и узнаем, подходит ли она именно вам.</p>
+    </div>
+
+    <div class="images-container">
+        <div class="image-card">
+            <img src="/images/main/phone.jpg" alt="Телефон">
+            <p>Твой телефон — инженеры</p>
+        </div>
+
+        <div class="image-card">
+            <img src="/images/main/metro.jpg" alt="Метро">
+            <p>Метро — инженеры</p>
+        </div>
+
+        <div class="image-card">
+            <img src="/images/main/space.jpg" alt="Космос">
+            <p>Космос — инженеры</p>
+        </div>
+    </div>
+</div>
+
+<div class="doors-section">
+    <h2 class="doors-title">Узнай больше о себе и о профессии</h2>
+
+    <div class="doors-wrapper">
+        <a href="/facts" class="door">Факты</a>
+
+        <div class="road-perspective">
+            <div class="road-surface"></div>
+            <div class="road-lines"></div>
+        </div>
+
+        <a href="/quiz" class="door">Викторина</a>
+    </div>
+
+    <p class="doors-subtitle">Выбери свой путь!</p>
+</div>
+</body>
+</html>
